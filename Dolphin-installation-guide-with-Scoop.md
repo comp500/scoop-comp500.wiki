@@ -1,4 +1,3 @@
-# Dolphin Installation guide with Scoop
 [Guide for Cemu](https://github.com/comp500/scoop-comp500/blob/master/Cemu.md)
 
 ### Prerequisites
