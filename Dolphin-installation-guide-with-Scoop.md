@@ -1,4 +1,4 @@
-[Guide for Cemu](https://github.com/comp500/scoop-comp500/blob/master/Cemu.md)
+[Guide for Cemu](https://github.com/comp500/scoop-comp500/wiki/Cemu-installation-guide-with-Scoop)
 
 ### Prerequisites
 - PowerShell 3 or newer, usually included with Windows 10, Windows 8 and installable for Windows 7
