@@ -48,3 +48,10 @@ These addons will link themselves into your Cemu install, so that Cemu can use t
 - Ideally uninstall all addons before uninstalling Cemu.
 - Linking graphic packs can take a while, and could trigger antiviruses. Please wait for the process to complete. If it does not, you should go into `[Your user directory]\scoop\apps\cemu\current\graphicPacks` to manually remove them.
 - Occasionally the error `ERROR Couldn't remove '~\scoop\apps\cemugraphicspacks\671'; it may be in use.` or "Access denied" occurs when uninstalling cemu graphic packs. Restart your computer (or wait a while) to fix this problem.
+
+# Cemu Tools
+- `titledumper` Title dumper for ddd
+- `cemu-shortcut` Cemu Shortcut Tool
+
+### Cemu Shortcut Tool
+When you have installed it (`scoop install cemu-shortcut`), run "Cemu Shortcut Tool" from the Start Menu. Input the path of your game (or drag the file into the console), and follow the prompts to create a shortcut that starts your game on the desktop.
