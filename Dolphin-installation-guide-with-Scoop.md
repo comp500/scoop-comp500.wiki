@@ -1,5 +1,12 @@
 [Guide for Cemu](https://github.com/comp500/scoop-comp500/wiki/Cemu-installation-guide-with-Scoop)
 
+### Quick Start from cmd (if you know what you are doing)
+- `powershell`
+- `set-executionpolicy remotesigned -scope currentuser`
+- `iex (new-object net.webclient).downloadstring('https://get.scoop.sh')`
+- `scoop bucket add comp500 https://github.com/comp500/scoop-comp500/`
+- `scoop install dolphin-dev`
+
 ### Prerequisites
 - PowerShell 3 or newer, usually included with Windows 10, Windows 8 and installable for Windows 7
 
