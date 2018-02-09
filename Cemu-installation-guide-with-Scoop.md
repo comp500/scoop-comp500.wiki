@@ -6,7 +6,7 @@
 - `iex (new-object net.webclient).downloadstring('https://get.scoop.sh')`
 - `scoop bucket add comp500 https://github.com/comp500/scoop-comp500/`
 - `scoop install cemu`
-- Optional: `scoop install cemugraphicspacks`
+- Optional: `scoop install cemugraphicpacks`
 
 ### Prerequisites
 - PowerShell 3 or newer, usually included with Windows 10, Windows 8 and installable for Windows 7
@@ -47,7 +47,7 @@ These addons will link themselves into your Cemu install, so that Cemu can use t
 - When updating Cemu, uninstall and reinstall cemuhook, or run cemuhook-install.ps1 in the cemuhook directory.
 - Ideally uninstall all addons before uninstalling Cemu.
 - Linking graphic packs can take a while, and could trigger antiviruses. Please wait for the process to complete. If it does not, you should go into `[Your user directory]\scoop\apps\cemu\current\graphicPacks` to manually remove them.
-- Occasionally the error `ERROR Couldn't remove '~\scoop\apps\cemugraphicspacks\671'; it may be in use.` or "Access denied" occurs when uninstalling cemu graphic packs. Restart your computer (or wait a while) to fix this problem.
+- Occasionally the error `ERROR Couldn't remove '~\scoop\apps\cemugraphicpacks\671'; it may be in use.` or "Access denied" occurs when uninstalling cemu graphic packs. Restart your computer (or wait a while) to fix this problem.
 
 # Cemu Tools
 - `titledumper` Title dumper for ddd
